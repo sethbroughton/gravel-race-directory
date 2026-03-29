@@ -1,0 +1,92 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Gravel Race",
+  "type": "object",
+  "required": ["id", "name", "dates", "location", "distances", "website"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique slug identifier, e.g. 'unbound-gravel'"
+    },
+    "name": {
+      "type": "string",
+      "description": "Full race name"
+    },
+    "dates": {
+      "type": "array",
+      "description": "One or more event dates (some races span multiple days or have multiple waves)",
+      "items": {
+        "type": "object",
+        "required": ["start"],
+        "properties": {
+          "start": { "type": "string", "format": "date", "description": "YYYY-MM-DD" },
+          "end": { "type": "string", "format": "date", "description": "YYYY-MM-DD, if multi-day" },
+          "label": { "type": "string", "description": "Optional label, e.g. '100mi wave', 'Day 1'" }
+        }
+      }
+    },
+    "location": {
+      "type": "object",
+      "required": ["city", "country"],
+      "properties": {
+        "city": { "type": "string" },
+        "state": { "type": "string", "description": "State or province code, e.g. 'KS'" },
+        "country": { "type": "string", "description": "ISO 3166-1 alpha-2 country code, e.g. 'US'" },
+        "lat": { "type": "number" },
+        "lng": { "type": "number" }
+      }
+    },
+    "distances": {
+      "type": "array",
+      "description": "Available race distances",
+      "items": {
+        "type": "object",
+        "required": ["miles", "km"],
+        "properties": {
+          "miles": { "type": "number" },
+          "km": { "type": "number" },
+          "label": { "type": "string", "description": "Optional label, e.g. '200', 'Short Course'" }
+        }
+      }
+    },
+    "website": { "type": "string", "format": "uri" },
+    "registration_url": { "type": "string", "format": "uri" },
+    "registration_status": {
+      "type": "string",
+      "enum": ["open", "closed", "waitlist", "announced", "unknown"]
+    },
+    "series": {
+      "type": "string",
+      "description": "Race series affiliation, e.g. 'Life Time Grand Prix', 'Belgian Waffle Ride Series'"
+    },
+    "surface": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["gravel", "dirt", "pavement", "singletrack", "doubletrack", "sand", "mud"]
+      }
+    },
+    "elevation": {
+      "type": "object",
+      "properties": {
+        "ft": { "type": "number" },
+        "m": { "type": "number" }
+      }
+    },
+    "prize_money": {
+      "type": "object",
+      "description": "Prize purse details",
+      "properties": {
+        "total_usd": { "type": "number", "description": "Total prize purse in USD" },
+        "currency": { "type": "string", "description": "ISO 4217 currency code, e.g. 'USD', 'EUR'" },
+        "notes": { "type": "string", "description": "e.g. 'Equal prize split men/women', 'Top 5 paid'" }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "e.g. 'iconic', 'beginner-friendly', 'UCI', 'qualifier'"
+    },
+    "description": { "type": "string" }
+  }
+}

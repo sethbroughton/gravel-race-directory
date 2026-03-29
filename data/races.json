@@ -1,0 +1,932 @@
+[
+  {
+    "id": "unbound-gravel",
+    "name": "Unbound Gravel",
+    "dates": [
+      { "start": "2025-06-07", "end": "2025-06-08", "label": "Race Weekend" }
+    ],
+    "location": { "city": "Emporia", "state": "KS", "country": "US", "lat": 38.4039, "lng": -96.1817 },
+    "distances": [
+      { "miles": 25, "km": 40, "label": "25" },
+      { "miles": 100, "km": 161, "label": "100" },
+      { "miles": 200, "km": 322, "label": "200" }
+    ],
+    "website": "https://unboundgravel.com",
+    "registration_status": "closed",
+    "series": "Life Time Grand Prix",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 11000, "m": 3353 },
+    "prize_money": { "total_usd": 150000, "currency": "USD", "notes": "Equal prize split men/women" },
+    "tags": ["iconic", "competitive", "UCI", "bucket-list"],
+    "description": "The world's premier gravel race, held on the Flint Hills of Kansas."
+  },
+  {
+    "id": "belgian-waffle-ride-cedar-city",
+    "name": "Belgian Waffle Ride Cedar City",
+    "dates": [
+      { "start": "2025-05-03", "label": "Race Day" }
+    ],
+    "location": { "city": "Cedar City", "state": "UT", "country": "US", "lat": 37.6775, "lng": -113.0619 },
+    "distances": [
+      { "miles": 45, "km": 72, "label": "Wafer" },
+      { "miles": 130, "km": 209, "label": "Waffle" }
+    ],
+    "website": "https://www.belgianwaffleride.bike",
+    "registration_status": "open",
+    "series": "Belgian Waffle Ride Series",
+    "surface": ["gravel", "singletrack", "pavement"],
+    "elevation": { "ft": 12000, "m": 3658 },
+    "prize_money": { "total_usd": 25000, "currency": "USD", "notes": "Top 5 men and women" },
+    "tags": ["competitive", "mixed-surface", "scenic"],
+    "description": "Epic mixed-surface gravel race in the red rocks of southern Utah."
+  },
+  {
+    "id": "belgian-waffle-ride-san-diego",
+    "name": "Belgian Waffle Ride San Diego",
+    "dates": [
+      { "start": "2025-04-06", "label": "Race Day" }
+    ],
+    "location": { "city": "San Marcos", "state": "CA", "country": "US", "lat": 33.1434, "lng": -117.1661 },
+    "distances": [
+      { "miles": 45, "km": 72, "label": "Wafer" },
+      { "miles": 130, "km": 209, "label": "Waffle" }
+    ],
+    "website": "https://www.belgianwaffleride.bike",
+    "registration_status": "closed",
+    "series": "Belgian Waffle Ride Series",
+    "surface": ["gravel", "singletrack", "pavement"],
+    "elevation": { "ft": 10500, "m": 3200 },
+    "prize_money": { "total_usd": 25000, "currency": "USD", "notes": "Top 5 men and women" },
+    "tags": ["competitive", "mixed-surface", "iconic"],
+    "description": "The original Belgian Waffle Ride, a punishing mixed-surface classic in Southern California."
+  },
+  {
+    "id": "dirty-kanza-200",
+    "name": "Gravel Worlds",
+    "dates": [
+      { "start": "2025-08-16", "label": "Race Day" }
+    ],
+    "location": { "city": "Lincoln", "state": "NE", "country": "US", "lat": 40.8136, "lng": -96.7026 },
+    "distances": [
+      { "miles": 75, "km": 121, "label": "Short" },
+      { "miles": 150, "km": 241, "label": "Long" },
+      { "miles": 300, "km": 483, "label": "Gravel Worlds" }
+    ],
+    "website": "https://www.gravel-worlds.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 7000, "m": 2134 },
+    "prize_money": { "total_usd": 10000, "currency": "USD" },
+    "tags": ["beginner-friendly", "competitive", "bucket-list"],
+    "description": "One of the largest gravel events in the midwest, held on the Nebraska prairie."
+  },
+  {
+    "id": "leadville-trail-100-mtb",
+    "name": "Crusher in the Tushar",
+    "dates": [
+      { "start": "2025-07-12", "label": "Race Day" }
+    ],
+    "location": { "city": "Beaver", "state": "UT", "country": "US", "lat": 38.2747, "lng": -112.6413 },
+    "distances": [
+      { "miles": 70, "km": 113, "label": "Full" },
+      { "miles": 35, "km": 56, "label": "Half" }
+    ],
+    "website": "https://www.crushertushar.com",
+    "registration_status": "open",
+    "series": "Life Time Grand Prix",
+    "surface": ["gravel", "dirt", "pavement"],
+    "elevation": { "ft": 10000, "m": 3048 },
+    "prize_money": { "total_usd": 20000, "currency": "USD" },
+    "tags": ["competitive", "high-altitude", "climbing"],
+    "description": "High-altitude suffer fest through the Tushar Mountains of Utah."
+  },
+  {
+    "id": "mid-south",
+    "name": "Mid South",
+    "dates": [
+      { "start": "2025-03-08", "label": "Race Day" }
+    ],
+    "location": { "city": "Stillwater", "state": "OK", "country": "US", "lat": 36.1156, "lng": -97.0584 },
+    "distances": [
+      { "miles": 45, "km": 72, "label": "45" },
+      { "miles": 100, "km": 161, "label": "100" }
+    ],
+    "website": "https://midsouthgravel.com",
+    "registration_status": "closed",
+    "series": "Life Time Grand Prix",
+    "surface": ["gravel", "dirt", "mud"],
+    "elevation": { "ft": 4500, "m": 1372 },
+    "prize_money": { "total_usd": 30000, "currency": "USD" },
+    "tags": ["competitive", "muddy", "early-season"],
+    "description": "Early-season classic through the red dirt roads of Oklahoma."
+  },
+  {
+    "id": "land-run-100",
+    "name": "Land Run 100",
+    "dates": [
+      { "start": "2025-03-01", "label": "Race Day" }
+    ],
+    "location": { "city": "Stillwater", "state": "OK", "country": "US", "lat": 36.1156, "lng": -97.0584 },
+    "distances": [
+      { "miles": 50, "km": 80, "label": "50" },
+      { "miles": 100, "km": 161, "label": "100" }
+    ],
+    "website": "https://www.landrun100.com",
+    "registration_status": "closed",
+    "surface": ["gravel", "dirt", "mud"],
+    "elevation": { "ft": 3500, "m": 1067 },
+    "tags": ["iconic", "muddy", "community"],
+    "description": "A beloved early-season gravel event famous for red mud and community spirit."
+  },
+  {
+    "id": "dirty-dozen-gravel",
+    "name": "SBT GRVL",
+    "dates": [
+      { "start": "2025-08-16", "label": "Race Day" }
+    ],
+    "location": { "city": "Steamboat Springs", "state": "CO", "country": "US", "lat": 40.4850, "lng": -106.8317 },
+    "distances": [
+      { "miles": 38, "km": 61, "label": "Black 38" },
+      { "miles": 66, "km": 106, "label": "Blue 66" },
+      { "miles": 144, "km": 232, "label": "Red 144" }
+    ],
+    "website": "https://sbtgrvl.com",
+    "registration_status": "open",
+    "series": "Life Time Grand Prix",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 9200, "m": 2804 },
+    "prize_money": { "total_usd": 50000, "currency": "USD", "notes": "Equal prize split men/women" },
+    "tags": ["competitive", "high-altitude", "scenic", "bucket-list"],
+    "description": "High-altitude gravel racing in the Yampa Valley surrounding Steamboat Springs, CO."
+  },
+  {
+    "id": "rebecca-project",
+    "name": "Rebecca's Private Idaho",
+    "dates": [
+      { "start": "2025-09-05", "end": "2025-09-06", "label": "Race Weekend" }
+    ],
+    "location": { "city": "Ketchum", "state": "ID", "country": "US", "lat": 43.6807, "lng": -114.3632 },
+    "distances": [
+      { "miles": 60, "km": 97, "label": "Potato" },
+      { "miles": 100, "km": 161, "label": "Queen/King" }
+    ],
+    "website": "https://rebeccasprivateidaho.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 8500, "m": 2591 },
+    "prize_money": { "total_usd": 15000, "currency": "USD" },
+    "tags": ["scenic", "high-altitude", "community"],
+    "description": "Founded by Rebecca Rusch, this scenic event takes place in the mountains of central Idaho."
+  },
+  {
+    "id": "grinduro-california",
+    "name": "Grinduro California",
+    "dates": [
+      { "start": "2025-10-04", "end": "2025-10-05", "label": "Race Weekend" }
+    ],
+    "location": { "city": "Quincy", "state": "CA", "country": "US", "lat": 39.9368, "lng": -120.9469 },
+    "distances": [
+      { "miles": 60, "km": 97, "label": "Full" }
+    ],
+    "website": "https://grinduro.com",
+    "registration_status": "open",
+    "surface": ["gravel", "singletrack", "dirt"],
+    "elevation": { "ft": 7000, "m": 2134 },
+    "tags": ["festival", "mixed-surface", "fun", "community"],
+    "description": "A unique timed-segment gravel-enduro format with a festival atmosphere."
+  },
+  {
+    "id": "hot-rocks-gravel",
+    "name": "Tucson Gravel",
+    "dates": [
+      { "start": "2025-02-22", "label": "Race Day" }
+    ],
+    "location": { "city": "Tucson", "state": "AZ", "country": "US", "lat": 32.2226, "lng": -110.9747 },
+    "distances": [
+      { "miles": 40, "km": 64, "label": "Short" },
+      { "miles": 100, "km": 161, "label": "Long" }
+    ],
+    "website": "https://tucsongravel.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 5000, "m": 1524 },
+    "tags": ["desert", "winter-racing", "beginner-friendly"],
+    "description": "Desert gravel racing in the Sonoran Desert near Tucson."
+  },
+  {
+    "id": "dirty-blue-ridge",
+    "name": "Pisgah Monster Cross",
+    "dates": [
+      { "start": "2025-10-25", "label": "Race Day" }
+    ],
+    "location": { "city": "Brevard", "state": "NC", "country": "US", "lat": 35.2337, "lng": -82.7343 },
+    "distances": [
+      { "miles": 40, "km": 64, "label": "40" },
+      { "miles": 70, "km": 113, "label": "70" }
+    ],
+    "website": "https://pisgahmonstercross.com",
+    "registration_status": "open",
+    "surface": ["gravel", "singletrack", "dirt"],
+    "elevation": { "ft": 8500, "m": 2591 },
+    "tags": ["mixed-surface", "fall-foliage", "technical"],
+    "description": "Classic fall mixed-surface event deep in the Pisgah National Forest."
+  },
+  {
+    "id": "almanzo-100",
+    "name": "Almanzo 100",
+    "dates": [
+      { "start": "2025-05-17", "label": "Race Day" }
+    ],
+    "location": { "city": "Spring Valley", "state": "MN", "country": "US", "lat": 43.6875, "lng": -92.0638 },
+    "distances": [
+      { "miles": 100, "km": 161, "label": "100" },
+      { "miles": 162, "km": 261, "label": "Royal 162" }
+    ],
+    "website": "https://www.almanzo100.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 5500, "m": 1676 },
+    "tags": ["iconic", "midwest", "community"],
+    "description": "One of the original gravel races, held on the limestone gravel roads of Minnesota."
+  },
+  {
+    "id": "barry-roubaix",
+    "name": "Barry-Roubaix",
+    "dates": [
+      { "start": "2025-04-26", "label": "Race Day" }
+    ],
+    "location": { "city": "Hastings", "state": "MI", "country": "US", "lat": 42.6461, "lng": -85.2938 },
+    "distances": [
+      { "miles": 22, "km": 35, "label": "22" },
+      { "miles": 36, "km": 58, "label": "36" },
+      { "miles": 62, "km": 100, "label": "62" },
+      { "miles": 100, "km": 161, "label": "100" }
+    ],
+    "website": "https://barry-roubaix.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt", "pavement"],
+    "elevation": { "ft": 4000, "m": 1219 },
+    "tags": ["beginner-friendly", "large-event", "spring"],
+    "description": "The largest gravel race in Michigan with options for all levels."
+  },
+  {
+    "id": "rasputitsa",
+    "name": "Rasputitsa",
+    "dates": [
+      { "start": "2025-04-26", "label": "Race Day" }
+    ],
+    "location": { "city": "Burke", "state": "VT", "country": "US", "lat": 44.5959, "lng": -71.9243 },
+    "distances": [
+      { "miles": 25, "km": 40, "label": "Short" },
+      { "miles": 40, "km": 64, "label": "Long" }
+    ],
+    "website": "https://rasputitsagravel.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt", "mud"],
+    "elevation": { "ft": 4500, "m": 1372 },
+    "tags": ["muddy", "spring", "northeast", "iconic"],
+    "description": "Vermont's legendary mud season gravel race."
+  },
+  {
+    "id": "dirty-south-roubaix",
+    "name": "Dirty South Roubaix",
+    "dates": [
+      { "start": "2025-01-25", "label": "Race Day" }
+    ],
+    "location": { "city": "Griffin", "state": "GA", "country": "US", "lat": 33.2468, "lng": -84.2641 },
+    "distances": [
+      { "miles": 34, "km": 55, "label": "Short" },
+      { "miles": 67, "km": 108, "label": "Long" }
+    ],
+    "website": "https://dirtysouthroubaix.com",
+    "registration_status": "closed",
+    "surface": ["gravel", "dirt", "pavement"],
+    "elevation": { "ft": 2500, "m": 762 },
+    "tags": ["winter-racing", "southeast", "community"],
+    "description": "A classic winter gravel race through the red clay roads of Georgia."
+  },
+  {
+    "id": "gravel-locos",
+    "name": "Gravel Locos",
+    "dates": [
+      { "start": "2025-05-10", "label": "Race Day" }
+    ],
+    "location": { "city": "Hico", "state": "TX", "country": "US", "lat": 31.9835, "lng": -98.0294 },
+    "distances": [
+      { "miles": 55, "km": 89, "label": "55" },
+      { "miles": 100, "km": 161, "label": "100" }
+    ],
+    "website": "https://gravelocos.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 4000, "m": 1219 },
+    "tags": ["texas", "competitive", "spring"],
+    "description": "A premier Texas gravel event through the Hill Country."
+  },
+  {
+    "id": "flint-hills-unity-ride",
+    "name": "Kanza 200 Gravel Challenge",
+    "dates": [
+      { "start": "2025-09-27", "label": "Race Day" }
+    ],
+    "location": { "city": "Council Grove", "state": "KS", "country": "US", "lat": 38.6611, "lng": -96.4922 },
+    "distances": [
+      { "miles": 100, "km": 161, "label": "100" },
+      { "miles": 200, "km": 322, "label": "200" }
+    ],
+    "website": "https://kanza200.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 6000, "m": 1829 },
+    "tags": ["flint-hills", "kansas", "endurance"],
+    "description": "A challenging gravel endurance event in the Flint Hills of Kansas."
+  },
+  {
+    "id": "dirty-bismarck",
+    "name": "Maah Daah Hey 100",
+    "dates": [
+      { "start": "2025-09-13", "label": "Race Day" }
+    ],
+    "location": { "city": "Medora", "state": "ND", "country": "US", "lat": 46.9138, "lng": -103.5274 },
+    "distances": [
+      { "miles": 100, "km": 161, "label": "100" }
+    ],
+    "website": "https://maahdaahheyhundred.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt", "singletrack"],
+    "elevation": { "ft": 8000, "m": 2438 },
+    "tags": ["remote", "scenic", "north-dakota", "endurance"],
+    "description": "Epic gravel and trail event through the Badlands of North Dakota."
+  },
+  {
+    "id": "ovre-eidfjord-gravel",
+    "name": "Trond Ulseth Gravel Race",
+    "dates": [
+      { "start": "2025-08-02", "label": "Race Day" }
+    ],
+    "location": { "city": "Eidfjord", "country": "NO", "lat": 60.4682, "lng": 7.0729 },
+    "distances": [
+      { "miles": 62, "km": 100, "label": "100km" },
+      { "miles": 124, "km": 200, "label": "200km" }
+    ],
+    "website": "https://hardangergravelrace.no",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 11000, "m": 3353 },
+    "tags": ["international", "norway", "scenic", "fjords"],
+    "description": "Stunning gravel racing through the Norwegian fjords and mountains."
+  },
+  {
+    "id": "flandrien-gravel",
+    "name": "Gravel Ronde van Vlaanderen",
+    "dates": [
+      { "start": "2025-03-29", "label": "Race Day" }
+    ],
+    "location": { "city": "Oudenaarde", "country": "BE", "lat": 50.8484, "lng": 3.6053 },
+    "distances": [
+      { "miles": 56, "km": 90, "label": "Sportive" },
+      { "miles": 112, "km": 180, "label": "Full" }
+    ],
+    "website": "https://www.rondevanvlaanderen.be",
+    "registration_status": "open",
+    "surface": ["gravel", "cobblestone", "pavement"],
+    "elevation": { "ft": 5500, "m": 1676 },
+    "tags": ["international", "belgium", "iconic", "cobbles"],
+    "description": "The gravel version of the legendary Tour of Flanders cobbled classic."
+  },
+  {
+    "id": "torino-nice-rally",
+    "name": "Torino-Nice Rally",
+    "dates": [
+      { "start": "2025-09-06", "end": "2025-09-10", "label": "Multi-day event" }
+    ],
+    "location": { "city": "Turin", "country": "IT", "lat": 45.0703, "lng": 7.6869 },
+    "distances": [
+      { "miles": 373, "km": 600, "label": "Full Route" }
+    ],
+    "website": "https://torinonicerally.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt", "pavement"],
+    "elevation": { "ft": 55000, "m": 16764 },
+    "tags": ["international", "italy", "france", "multi-day", "bikepacking"],
+    "description": "A multi-day gravel adventure from Turin, Italy to Nice, France across the Alps."
+  },
+  {
+    "id": "veneto-gravel",
+    "name": "Veneto Gravel Race",
+    "dates": [
+      { "start": "2025-10-12", "label": "Race Day" }
+    ],
+    "location": { "city": "Verona", "country": "IT", "lat": 45.4384, "lng": 10.9916 },
+    "distances": [
+      { "miles": 75, "km": 120, "label": "Medium" },
+      { "miles": 137, "km": 220, "label": "Long" }
+    ],
+    "website": "https://venetogravel.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 10000, "m": 3048 },
+    "tags": ["international", "italy", "scenic"],
+    "description": "Gravel racing through the vineyards and hills of the Veneto region."
+  },
+  {
+    "id": "transpyrenees",
+    "name": "TransPyrenees Race",
+    "dates": [
+      { "start": "2025-08-23", "end": "2025-08-30", "label": "Multi-day event" }
+    ],
+    "location": { "city": "Hendaye", "country": "FR", "lat": 43.3600, "lng": -1.7762 },
+    "distances": [
+      { "miles": 746, "km": 1200, "label": "Full Route" }
+    ],
+    "website": "https://transpyrenees.cc",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt", "singletrack", "pavement"],
+    "elevation": { "ft": 88000, "m": 26822 },
+    "tags": ["international", "france", "spain", "ultra", "multi-day", "unsupported"],
+    "description": "An unsupported ultra-endurance race across the Pyrenees mountains."
+  },
+  {
+    "id": "coast-starlight-gravel",
+    "name": "Big Sugar Gravel",
+    "dates": [
+      { "start": "2025-10-25", "label": "Race Day" }
+    ],
+    "location": { "city": "Bentonville", "state": "AR", "country": "US", "lat": 36.3729, "lng": -94.2088 },
+    "distances": [
+      { "miles": 65, "km": 105, "label": "Little Sugar" },
+      { "miles": 100, "km": 161, "label": "Big Sugar" }
+    ],
+    "website": "https://bigsugargravel.com",
+    "registration_status": "open",
+    "series": "Life Time Grand Prix",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 7500, "m": 2286 },
+    "prize_money": { "total_usd": 30000, "currency": "USD" },
+    "tags": ["competitive", "ozarks", "fall", "season-finale"],
+    "description": "The Life Time Grand Prix season finale in the Ozark hills of northwest Arkansas."
+  },
+  {
+    "id": "cactus-cup-gravel",
+    "name": "Cactus Cup Gravel",
+    "dates": [
+      { "start": "2025-03-15", "label": "Race Day" }
+    ],
+    "location": { "city": "McDowell Mountain", "state": "AZ", "country": "US", "lat": 33.6871, "lng": -111.7393 },
+    "distances": [
+      { "miles": 50, "km": 80, "label": "50" },
+      { "miles": 100, "km": 161, "label": "100" }
+    ],
+    "website": "https://cactuscupaz.com",
+    "registration_status": "closed",
+    "surface": ["gravel", "dirt", "singletrack"],
+    "elevation": { "ft": 5000, "m": 1524 },
+    "tags": ["desert", "arizona", "spring", "mixed-surface"],
+    "description": "Desert gravel racing in the Sonoran Desert of Arizona."
+  },
+  {
+    "id": "gravel-worlds-sweden",
+    "name": "Vätternrundan Gravel",
+    "dates": [
+      { "start": "2025-06-14", "label": "Race Day" }
+    ],
+    "location": { "city": "Motala", "country": "SE", "lat": 58.5375, "lng": 15.0365 },
+    "distances": [
+      { "miles": 62, "km": 100, "label": "100km" },
+      { "miles": 186, "km": 300, "label": "300km" }
+    ],
+    "website": "https://vatternrundan.se",
+    "registration_status": "open",
+    "surface": ["gravel", "pavement"],
+    "elevation": { "ft": 5000, "m": 1524 },
+    "tags": ["international", "sweden", "lake", "scenic"],
+    "description": "Gravel route around the stunning Lake Vättern in Sweden."
+  },
+  {
+    "id": "trail-dog-100",
+    "name": "Huracan 300",
+    "dates": [
+      { "start": "2025-02-08", "label": "Race Day" }
+    ],
+    "location": { "city": "Clermont", "state": "FL", "country": "US", "lat": 28.5494, "lng": -81.7729 },
+    "distances": [
+      { "miles": 300, "km": 483, "label": "300" }
+    ],
+    "website": "https://huracan300.com",
+    "registration_status": "closed",
+    "surface": ["gravel", "dirt", "sand"],
+    "elevation": { "ft": 1500, "m": 457 },
+    "tags": ["ultra", "florida", "self-supported", "unique"],
+    "description": "A 300-mile unsupported gravel race through the unique terrain of central Florida."
+  },
+  {
+    "id": "six-gap-gravel",
+    "name": "Six Gap Gran Fondo",
+    "dates": [
+      { "start": "2025-09-27", "label": "Race Day" }
+    ],
+    "location": { "city": "Dahlonega", "state": "GA", "country": "US", "lat": 34.5326, "lng": -83.9849 },
+    "distances": [
+      { "miles": 65, "km": 105, "label": "Three Gap" },
+      { "miles": 102, "km": 164, "label": "Six Gap" }
+    ],
+    "website": "https://sixgap.com",
+    "registration_status": "open",
+    "surface": ["gravel", "pavement"],
+    "elevation": { "ft": 11000, "m": 3353 },
+    "tags": ["climbing", "georgia", "fall", "mountains"],
+    "description": "Epic climbing event through the Blue Ridge Mountains of northern Georgia."
+  },
+  {
+    "id": "ozark-gravel",
+    "name": "Ouachita Challenge",
+    "dates": [
+      { "start": "2025-04-05", "label": "Race Day" }
+    ],
+    "location": { "city": "Mount Ida", "state": "AR", "country": "US", "lat": 34.5565, "lng": -93.6302 },
+    "distances": [
+      { "miles": 60, "km": 97, "label": "60" }
+    ],
+    "website": "https://ouachitachallenge.com",
+    "registration_status": "open",
+    "surface": ["gravel", "singletrack", "doubletrack"],
+    "elevation": { "ft": 6000, "m": 1829 },
+    "tags": ["mixed-surface", "arkansas", "challenging"],
+    "description": "A challenging mixed-surface event in the Ouachita Mountains of Arkansas."
+  },
+  {
+    "id": "alta-alpina",
+    "name": "Alta Alpina Cycling Challenge",
+    "dates": [
+      { "start": "2025-06-28", "label": "Race Day" }
+    ],
+    "location": { "city": "Markleeville", "state": "CA", "country": "US", "lat": 38.6935, "lng": -119.7760 },
+    "distances": [
+      { "miles": 52, "km": 84, "label": "Half" },
+      { "miles": 105, "km": 169, "label": "Full" }
+    ],
+    "website": "https://altaalpina.org",
+    "registration_status": "open",
+    "surface": ["gravel", "pavement"],
+    "elevation": { "ft": 16000, "m": 4877 },
+    "tags": ["climbing", "california", "sierra-nevada", "high-altitude"],
+    "description": "High-altitude challenge through the Sierra Nevada passes near Lake Tahoe."
+  },
+  {
+    "id": "gravel-race-australia",
+    "name": "Peaks Challenge Falls Creek",
+    "dates": [
+      { "start": "2025-03-01", "label": "Race Day" }
+    ],
+    "location": { "city": "Falls Creek", "country": "AU", "lat": -36.8667, "lng": 147.2833 },
+    "distances": [
+      { "miles": 93, "km": 150, "label": "Full" }
+    ],
+    "website": "https://peakschallenge.com.au",
+    "registration_status": "open",
+    "surface": ["gravel", "pavement"],
+    "elevation": { "ft": 17000, "m": 5182 },
+    "tags": ["international", "australia", "climbing", "high-altitude"],
+    "description": "Epic high-alpine challenge through the Victorian High Country of Australia."
+  },
+  {
+    "id": "oregon-outback",
+    "name": "Oregon Outback",
+    "dates": [
+      { "start": "2025-06-07", "label": "Race Day" }
+    ],
+    "location": { "city": "Klamath Falls", "state": "OR", "country": "US", "lat": 42.2249, "lng": -121.7817 },
+    "distances": [
+      { "miles": 363, "km": 584, "label": "Full Route" }
+    ],
+    "website": "https://oregonoutback.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 20000, "m": 6096 },
+    "tags": ["ultra", "oregon", "remote", "self-supported"],
+    "description": "A self-supported ultra-distance gravel route across the remote Oregon outback."
+  },
+  {
+    "id": "tour-de-donut",
+    "name": "Tour de Donut",
+    "dates": [
+      { "start": "2025-08-02", "label": "Race Day" }
+    ],
+    "location": { "city": "Staunton", "state": "IL", "country": "US", "lat": 39.0120, "lng": -89.7912 },
+    "distances": [
+      { "miles": 30, "km": 48, "label": "30" }
+    ],
+    "website": "https://tourdedonut.com",
+    "registration_status": "open",
+    "surface": ["gravel", "pavement"],
+    "elevation": { "ft": 1000, "m": 305 },
+    "tags": ["fun", "quirky", "beginner-friendly", "community"],
+    "description": "A beloved fun race where eating donuts subtracts time from your finish. A uniquely American gravel experience."
+  },
+  {
+    "id": "dirty-reiver",
+    "name": "Dirty Reiver",
+    "dates": [
+      { "start": "2025-04-05", "label": "Race Day" }
+    ],
+    "location": { "city": "Kielder", "country": "GB", "lat": 55.2333, "lng": -2.5667 },
+    "distances": [
+      { "miles": 67, "km": 108, "label": "130km" },
+      { "miles": 42, "km": 68, "label": "68km" }
+    ],
+    "website": "https://dirtyreiver.co.uk",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt", "singletrack"],
+    "elevation": { "ft": 8500, "m": 2591 },
+    "tags": ["international", "uk", "scotland", "forest"],
+    "description": "The UK's most iconic gravel race through the vast Kielder Forest."
+  },
+  {
+    "id": "gravel-ride-africa",
+    "name": "Cape Epic Gravel",
+    "dates": [
+      { "start": "2025-03-22", "end": "2025-03-29", "label": "Multi-day event" }
+    ],
+    "location": { "city": "Stellenbosch", "country": "ZA", "lat": -33.9321, "lng": 18.8602 },
+    "distances": [
+      { "miles": 435, "km": 700, "label": "Full Route" }
+    ],
+    "website": "https://cape-epic.com",
+    "registration_status": "closed",
+    "surface": ["gravel", "singletrack", "dirt"],
+    "elevation": { "ft": 52000, "m": 15850 },
+    "prize_money": { "total_usd": 100000, "currency": "USD" },
+    "tags": ["international", "south-africa", "multi-day", "teams", "UCI"],
+    "description": "The world's premier mountain bike stage race, now including a gravel category."
+  },
+  {
+    "id": "lachlan-morton-alt-tour",
+    "name": "Gravel Race Japan",
+    "dates": [
+      { "start": "2025-11-01", "label": "Race Day" }
+    ],
+    "location": { "city": "Hokkaido", "country": "JP", "lat": 43.0642, "lng": 141.3469 },
+    "distances": [
+      { "miles": 93, "km": 150, "label": "150km" }
+    ],
+    "website": "https://gravelrace.jp",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 8000, "m": 2438 },
+    "tags": ["international", "japan", "scenic", "asia"],
+    "description": "Gravel racing through the stunning autumn landscapes of Hokkaido, Japan."
+  },
+  {
+    "id": "dirty-dozen-pittsburgh",
+    "name": "Dirty Dozen Pittsburgh",
+    "dates": [
+      { "start": "2025-11-22", "label": "Race Day" }
+    ],
+    "location": { "city": "Pittsburgh", "state": "PA", "country": "US", "lat": 40.4406, "lng": -79.9959 },
+    "distances": [
+      { "miles": 50, "km": 80, "label": "Full" }
+    ],
+    "website": "https://dirtydozenpgh.com",
+    "registration_status": "open",
+    "surface": ["pavement", "gravel"],
+    "elevation": { "ft": 10000, "m": 3048 },
+    "tags": ["climbing", "urban", "quirky", "iconic"],
+    "description": "Legendary hill-climbing event tackling Pittsburgh's steepest streets."
+  },
+  {
+    "id": "old-pueblo",
+    "name": "24 Hours in the Old Pueblo",
+    "dates": [
+      { "start": "2025-02-22", "end": "2025-02-23", "label": "24-hour event" }
+    ],
+    "location": { "city": "Tucson", "state": "AZ", "country": "US", "lat": 32.4487, "lng": -110.7477 },
+    "distances": [
+      { "miles": 17, "km": 27, "label": "Per lap" }
+    ],
+    "website": "https://epicrides.com/events/24-hours-in-the-old-pueblo",
+    "registration_status": "open",
+    "surface": ["singletrack", "gravel", "dirt"],
+    "elevation": { "ft": 1500, "m": 457 },
+    "tags": ["24-hour", "desert", "team", "solo"],
+    "description": "Iconic 24-hour desert race near Tucson with solo and team categories."
+  },
+  {
+    "id": "crusher-in-the-tushar",
+    "name": "Dark Sky Desert Marathon",
+    "dates": [
+      { "start": "2025-11-08", "label": "Race Day" }
+    ],
+    "location": { "city": "Borrego Springs", "state": "CA", "country": "US", "lat": 33.2553, "lng": -116.3750 },
+    "distances": [
+      { "miles": 50, "km": 80, "label": "50" },
+      { "miles": 100, "km": 161, "label": "100" }
+    ],
+    "website": "https://darkskygravelrace.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt", "sand"],
+    "elevation": { "ft": 5000, "m": 1524 },
+    "tags": ["desert", "california", "night-racing", "scenic"],
+    "description": "Night and dawn gravel racing through the Anza-Borrego Desert."
+  },
+  {
+    "id": "rule-of-three",
+    "name": "Rule of Three Gravel",
+    "dates": [
+      { "start": "2025-06-14", "label": "Race Day" }
+    ],
+    "location": { "city": "Plattsburgh", "state": "NY", "country": "US", "lat": 44.6995, "lng": -73.4529 },
+    "distances": [
+      { "miles": 33, "km": 53, "label": "33" },
+      { "miles": 66, "km": 106, "label": "66" },
+      { "miles": 99, "km": 159, "label": "99" }
+    ],
+    "website": "https://ruleofthreegravel.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 5000, "m": 1524 },
+    "tags": ["northeast", "adirondacks", "scenic", "beginner-friendly"],
+    "description": "Gravel racing in the Adirondack foothills of upstate New York."
+  },
+  {
+    "id": "pirate-cycling-league",
+    "name": "Pirate Cycling League Events",
+    "dates": [
+      { "start": "2025-04-12", "label": "Race Day" }
+    ],
+    "location": { "city": "Topeka", "state": "KS", "country": "US", "lat": 39.0473, "lng": -95.6752 },
+    "distances": [
+      { "miles": 50, "km": 80, "label": "50" },
+      { "miles": 100, "km": 161, "label": "100" }
+    ],
+    "website": "https://piratecyclingleague.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 3500, "m": 1067 },
+    "tags": ["kansas", "community", "affordable"],
+    "description": "Grassroots gravel racing on the Kansas limestone roads."
+  },
+  {
+    "id": "rebellion-gravel",
+    "name": "Rebellion Gravel",
+    "dates": [
+      { "start": "2025-07-19", "label": "Race Day" }
+    ],
+    "location": { "city": "Laramie", "state": "WY", "country": "US", "lat": 41.3114, "lng": -105.5911 },
+    "distances": [
+      { "miles": 50, "km": 80, "label": "50" },
+      { "miles": 100, "km": 161, "label": "100" }
+    ],
+    "website": "https://rebelliongravel.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 6000, "m": 1829 },
+    "tags": ["wyoming", "high-altitude", "summer"],
+    "description": "High-plains gravel racing in the wide open spaces of Wyoming."
+  },
+  {
+    "id": "emerald-isle-gravel",
+    "name": "Wild Atlantic Gravel",
+    "dates": [
+      { "start": "2025-09-06", "label": "Race Day" }
+    ],
+    "location": { "city": "Westport", "country": "IE", "lat": 53.8008, "lng": -9.5228 },
+    "distances": [
+      { "miles": 62, "km": 100, "label": "100km" },
+      { "miles": 124, "km": 200, "label": "200km" }
+    ],
+    "website": "https://wildatlanticgravel.ie",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt", "pavement"],
+    "elevation": { "ft": 9000, "m": 2743 },
+    "tags": ["international", "ireland", "coastal", "scenic"],
+    "description": "Gravel racing along Ireland's spectacular Wild Atlantic Way."
+  },
+  {
+    "id": "mont-ventoux-gravel",
+    "name": "Mont Ventoux Gravel",
+    "dates": [
+      { "start": "2025-05-24", "label": "Race Day" }
+    ],
+    "location": { "city": "Bédoin", "country": "FR", "lat": 44.1239, "lng": 5.1812 },
+    "distances": [
+      { "miles": 75, "km": 120, "label": "120km" },
+      { "miles": 112, "km": 180, "label": "180km" }
+    ],
+    "website": "https://montventouxgravelrace.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt", "pavement"],
+    "elevation": { "ft": 13000, "m": 3962 },
+    "tags": ["international", "france", "iconic", "climbing", "provence"],
+    "description": "Epic gravel climbing event summiting the legendary Giant of Provence."
+  },
+  {
+    "id": "lifetime-grand-prix-2025",
+    "name": "Life Time Garmin GRVL Scottsdale",
+    "dates": [
+      { "start": "2025-01-18", "label": "Race Day" }
+    ],
+    "location": { "city": "Scottsdale", "state": "AZ", "country": "US", "lat": 33.4942, "lng": -111.9261 },
+    "distances": [
+      { "miles": 50, "km": 80, "label": "50" },
+      { "miles": 100, "km": 161, "label": "100" }
+    ],
+    "website": "https://lifetime.life/events/grvl-scottsdale",
+    "registration_status": "closed",
+    "series": "Life Time Grand Prix",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 5000, "m": 1524 },
+    "prize_money": { "total_usd": 30000, "currency": "USD" },
+    "tags": ["competitive", "desert", "early-season", "winter-racing"],
+    "description": "The Life Time Grand Prix season opener in the Sonoran Desert."
+  },
+  {
+    "id": "gravel-locos-colorado",
+    "name": "Rad Dirt Fest",
+    "dates": [
+      { "start": "2025-09-27", "label": "Race Day" }
+    ],
+    "location": { "city": "Salida", "state": "CO", "country": "US", "lat": 38.5347, "lng": -105.9986 },
+    "distances": [
+      { "miles": 65, "km": 105, "label": "Long" },
+      { "miles": 30, "km": 48, "label": "Short" }
+    ],
+    "website": "https://raddirtfest.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 7500, "m": 2286 },
+    "tags": ["colorado", "fall", "festival", "community"],
+    "description": "A gravel festival and race in the Arkansas River Valley of Colorado."
+  },
+  {
+    "id": "lost-and-found-gravel",
+    "name": "Lost and Found Gravel",
+    "dates": [
+      { "start": "2025-06-07", "label": "Race Day" }
+    ],
+    "location": { "city": "Portola", "state": "CA", "country": "US", "lat": 39.8110, "lng": -120.4699 },
+    "distances": [
+      { "miles": 60, "km": 97, "label": "60" },
+      { "miles": 100, "km": 161, "label": "100" }
+    ],
+    "website": "https://lostandfoundgravel.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 7000, "m": 2134 },
+    "tags": ["california", "sierra-nevada", "scenic"],
+    "description": "Gravel racing through the Plumas County forests of northern California."
+  },
+  {
+    "id": "white-rim-gravel",
+    "name": "Canyonlands White Rim Gravel",
+    "dates": [
+      { "start": "2025-10-18", "label": "Race Day" }
+    ],
+    "location": { "city": "Moab", "state": "UT", "country": "US", "lat": 38.5733, "lng": -109.5498 },
+    "distances": [
+      { "miles": 100, "km": 161, "label": "Full" }
+    ],
+    "website": "https://whiterimgravel.com",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 5000, "m": 1524 },
+    "tags": ["desert", "utah", "iconic", "moab", "scenic"],
+    "description": "Gravel racing through Canyonlands National Park on the legendary White Rim Road."
+  },
+  {
+    "id": "gravel-nats",
+    "name": "USA Cycling Gravel National Championships",
+    "dates": [
+      { "start": "2025-08-23", "label": "Race Day" }
+    ],
+    "location": { "city": "Heber City", "state": "UT", "country": "US", "lat": 40.5069, "lng": -111.4132 },
+    "distances": [
+      { "miles": 80, "km": 129, "label": "Elite" },
+      { "miles": 50, "km": 80, "label": "Recreational" }
+    ],
+    "website": "https://usacycling.org/events/2025-usa-cycling-gravel-national-championships",
+    "registration_status": "open",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 8000, "m": 2438 },
+    "prize_money": { "total_usd": 20000, "currency": "USD" },
+    "tags": ["nationals", "competitive", "USA Cycling", "qualifier"],
+    "description": "The official USA Cycling Gravel National Championship event."
+  },
+  {
+    "id": "uci-gravel-world-champs",
+    "name": "UCI Gravel World Championships",
+    "dates": [
+      { "start": "2025-10-04", "label": "Race Day" }
+    ],
+    "location": { "city": "Graz", "country": "AT", "lat": 47.0707, "lng": 15.4395 },
+    "distances": [
+      { "miles": 143, "km": 230, "label": "Elite" }
+    ],
+    "website": "https://uci.org/discipline/gravel",
+    "registration_status": "announced",
+    "surface": ["gravel", "dirt"],
+    "elevation": { "ft": 12000, "m": 3658 },
+    "prize_money": { "total_usd": 200000, "currency": "EUR", "notes": "Equal prize split men/women" },
+    "tags": ["international", "UCI", "world-championship", "elite", "iconic"],
+    "description": "The pinnacle of gravel racing — the UCI Gravel World Championships."
+  }
+]
