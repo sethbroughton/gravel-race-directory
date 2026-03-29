@@ -1,0 +1,28 @@
+---
+import type { RegistrationStatus } from "../types";
+
+interface Props {
+  status?: RegistrationStatus;
+}
+const { status = "unknown" } = Astro.props;
+
+const styles: Record<RegistrationStatus, string> = {
+  open: "bg-emerald-100 text-emerald-800",
+  closed: "bg-stone-100 text-stone-600",
+  waitlist: "bg-amber-100 text-amber-800",
+  announced: "bg-blue-100 text-blue-800",
+  unknown: "bg-stone-100 text-stone-500",
+};
+const labels: Record<RegistrationStatus, string> = {
+  open: "Open",
+  closed: "Closed",
+  waitlist: "Waitlist",
+  announced: "Announced",
+  unknown: "—",
+};
+---
+
+<span class={`inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium ${styles[status]}`}>
+  {status === "open" && <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mr-1"></span>}
+  {labels[status]}
+</span>

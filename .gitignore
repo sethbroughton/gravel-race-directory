@@ -1,2 +1,5 @@
 mcp/node_modules/
 mcp/dist/
+web/node_modules/
+web/dist/
+web/.astro/
